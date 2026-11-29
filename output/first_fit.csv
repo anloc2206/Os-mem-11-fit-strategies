@@ -1,0 +1,11 @@
+step,strategy,action,pid,size,success,free_total,largest_hole,external_frag,internal_frag
+1,first_fit,alloc,P1,100,1,1900,1900,0,0
+2,first_fit,alloc,K4,70,1,1828,1828,0,2
+3,first_fit,alloc,P5,600,1,1228,1228,0,2
+4,first_fit,alloc,K5,50,1,1176,1176,0,4
+5,first_fit,alloc,K6,500,1,676,676,0,4
+6,first_fit,alloc,K7,300,1,376,376,0,4
+7,first_fit,free,K4,,0,376,376,0,4
+8,first_fit,free,P1,,1,476,376,0.2101,4
+9,first_fit,free,K5,,1,528,376,0.2879,2
+10,first_fit,alloc,A3,76,1,452,376,0.1681,2

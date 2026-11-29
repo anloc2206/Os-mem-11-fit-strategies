@@ -1,0 +1,12 @@
+action,pid,size
+init,,1408
+alloc,P1,100
+alloc,K4,70
+alloc,P5,100
+alloc,P6,30
+alloc,K5,152
+alloc,K6,500
+alloc,K8,300
+free,P1,
+free,P5,
+free,K5,
