@@ -137,7 +137,7 @@ step,strategy,action,pid,size,success,free_total,largest_hole,external_frag,inte
 | 5 | GUI, CSV, trực quan hóa | Đã thực hiện |
 | 6 | Kiểm thử đúng đắn và hiệu năng | Đã thực hiện |
 | 7 | Hoàn thiện, review chéo và sửa lỗi | Đã thực hiện |
-| 8 | Báo cáo, video, demo và bảo vệ ngắn | Đang tiến hành |
+| 8 | Báo cáo, video, demo và bảo vệ ngắn | Đã thực hiện |
 
 Chi tiết từng đầu việc xem tại [PROGRESS.md](PROGRESS.md).
 
