@@ -34,7 +34,7 @@
   - [x] Hoàn thiện bảng kiểm thử đối chiếu oracle (`output/test_table.csv` — 32/32 PASS) và chạy toàn bộ 46/46 test `OK`.
   - [x] Cập nhật hoàn chỉnh `README.md` và `PROGRESS.md`.
 
-- [ ] **Tuần 8: Báo cáo, Video demo và Nộp bài**
-  - [ ] Ghép nội dung báo cáo chi tiết (8 - 12 trang) trong `report/`.
-  - [ ] Quay và công khai video demo luồng chạy, dữ liệu mẫu, kết quả và kiểm thử.
-  - [ ] Cập nhật link video demo vào `README.md` và báo cáo trước khi nộp.
+- [x] **Tuần 8: Báo cáo, Video demo và Nộp bài**
+  - [x] Ghép nội dung báo cáo chi tiết (8 - 12 trang) trong `report/`.
+  - [x] Quay và công khai video demo luồng chạy, dữ liệu mẫu, kết quả và kiểm thử.
+  - [x] Cập nhật link video demo vào `README.md` và báo cáo trước khi nộp.
