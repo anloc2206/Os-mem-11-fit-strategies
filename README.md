@@ -31,8 +31,7 @@
 - **Quy tắc phá hòa (Tie-breaking):** Khi có nhiều lỗ trống cùng kích thước tối ưu, chọn lỗ có **địa chỉ bắt đầu nhỏ nhất** (index nhỏ nhất).
 - **Công thức phân mảnh ngoài (External Fragmentation):**
   - Nếu số lỗ trống $\le 1$ hoặc tổng vùng trống $= 0$: trả về `0.0`.
-  - Ngược lại: $1 - \frac{\text{largest\_hole}}{\text{free\_total}}$.
-
+  - Ngược lại: $$1 - \frac{\mathrm{largest\_hole}}{\mathrm{free\_total}}$$.
 ---
 
 ## 3. Cấu trúc thư mục
